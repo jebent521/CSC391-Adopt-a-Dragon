@@ -34,71 +34,142 @@ Required Elements:
     fields (e.g., Contact Information)
 - A <button> to submit the form -->
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8" />
     <title>Flame and Flight Conservancy</title>
-</head>
+  </head>
 
-<body>
+  <body>
     <header>
-        <img src="/assets/logo-v2.png" width=400 alt="Flame and Flight Conservancy" />
+      <img
+        src="/assets/logo-v2.png"
+        width="400"
+        alt="Flame and Flight Conservancy"
+      />
     </header>
     <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#mission">Our Mission</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#adopt">Adopt a dragon!</a></li>
-        </ul>
+      <p>
+        <a href="#home">Home</a>
+        •
+        <a href="#mission">Our Mission</a>
+        •
+        <a href="#about">About Us</a>
+        •
+        <a href="#adopt">Adopt a dragon!</a>
+      </p>
     </nav>
     <main>
-        <h1 id="home">Flame and Flight Conservancy</h1>
-        <p><em>Protecting the Legacy of the Skies</em></p>
+      <h1 id="home">Flame and Flight Conservancy</h1>
+      <p><em>Protecting the Legacy of the Skies</em></p>
 
-        <h2 id="mission">Our Mission</h2>
-        <p>The mission of the Flame and Flight Conservancy is to ensure the survival and flourishing of dragonkind
-            through responsible stewardship, public education, and specialized adoption. We believe that dragons are not
-            the "monsters" of folklore, but vital, sentient keystones of our natural world. By bridging the gap between
-            human communities and these majestic predators, we strive to transform fear into awe and conflict into
-            coexistence. Our goal is a world where every dragon—from the smallest pygmies to the grandest ancients—has a
-            safe territory to call home.</p>
+      <article>
+        <section>
+          <h2 id="mission">Our Mission</h2>
+          <p>
+            The mission of the Flame and Flight Conservancy is to ensure the
+            survival and flourishing of dragonkind through responsible
+            stewardship, public education, and specialized adoption. We believe
+            that dragons are not the "monsters" of folklore, but vital, sentient
+            keystones of our natural world. By bridging the gap between human
+            communities and these majestic predators, we strive to transform
+            fear into awe and conflict into coexistence. Our goal is a world
+            where every dragon—from the smallest pygmies to the grandest
+            ancients—has a safe territory to call home.
+          </p>
+        </section>
+        <section>
+          <h2 id="about">About Us</h2>
+          <p>
+            Founded by a coalition of master dracologists and retired
+            dragon-riders, the Flame and Flight Conservancy is the world's
+            premier non-profit dedicated to the rescue and rehabilitation of
+            displaced mythical creatures.
+          </p>
+          <aside>
+            <p>
+              One of our founders is none other than <b>Ninurta</b> of ancient
+              Sumerian myth! He learned the secrets of dragon riding and was so
+              powerful that people thought he was a god.
+            </p>
+          </aside>
+          <p>
+            As urban expansion encroaches on traditional nesting grounds, many
+            dragons find themselves "problematic" neighbors. We step in to
+            provide:
+          </p>
+          <ul>
+            <li>
+              <strong>Specialized Rehabilitation:</strong> Healing wings and
+              restoring inner fires in our state-of-the-art volcanic
+              sanctuaries.
+            </li>
+            <li>
+              <strong>The Adoption Initiative:</strong> A rigorous matching
+              process that pairs orphaned or displaced dragons with qualified
+              guardians who have the space, resources, and courage to care for
+              them.
+            </li>
+            <li>
+              <strong>Conservation Advocacy:</strong> Lobbying for the
+              protection of ley lines and high-altitude flight corridors.
+            </li>
+          </ul>
+          <p>
+            At Flame and Flight, we don't just save dragons; we preserve the
+            magic of our horizon. Whether it's a misplaced Frost-Drake or a
+            wayward Fire-Breather, we ensure that the flame never goes out and
+            the flight never ends.
+          </p>
+        </section>
+      </article>
 
-        <h2 id="about">About Us</h2>
-        <p>Founded by a coalition of master dracologists and retired dragon-riders, the Flame and Flight Conservancy is
-            the world's premier non-profit dedicated to the rescue and rehabilitation of displaced mythical creatures.
-        </p>
-
-        <p>As urban expansion encroaches on traditional nesting grounds, many dragons find themselves "problematic"
-            neighbors. We step in to provide:</p>
-
-        <ul>
-            <li><strong>Specialized Rehabilitation:</strong> Healing wings and restoring inner fires in our
-                state-of-the-art volcanic sanctuaries.</li>
-
-            <li><strong>The Adoption Initiative:</strong> A rigorous matching process that pairs orphaned or displaced
-                dragons with qualified guardians who have the space, resources, and courage to care for them.</li>
-
-            <li><strong>Conservation Advocacy:</strong> Lobbying for the protection of ley lines and high-altitude
-                flight corridors.</li>
-        </ul>
-
-        <p>
-            At Flame and Flight, we don't just save dragons; we preserve the magic of our horizon. Whether it's a
-            misplaced Frost-Drake or a wayward Fire-Breather, we ensure that the flame never goes out and the flight
-            never ends.
-        </p>
-
+      <section>
         <h2 id="adopt">Adopt a dragon!</h2>
-        <!-- todo implement form -->
+        <p>
+          If you feel called to be a dragon guardian, please fill out this form.
+          We will contact you if we think you are a good fit.
+        </p>
+        <form>
+          <fieldset>
+            <legend>Please provide your contact info</legend>
+            <div>
+              <label for="first_name">First name:</label>
+              <input type="text" id="first_name" />
+            </div>
+            <div>
+              <label for="last_name">Last name:</label>
+              <input type="text" id="last_name" />
+            </div>
+            <div>
+              <label for="email">Email:</label>
+              <input type="email" id="email" />
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Please tell us about where you live</legend>
+          </fieldset>
+          <div>
+            <input type="submit" value="Submit" />
+          </div>
+        </form>
+      </section>
     </main>
     <footer>
-        <p><em>Most images and text were <a href="https://gemini.google.com/share/c7a62cf97a3b" target="_blank"
-                    rel="noopener noreferrer">generated with AI</a></em></p>
-        <a href="mailto:contact@flameandflight.org">Contact us!</a>
+      <p>
+        <em
+          >Most images and text were
+          <a
+            href="https://gemini.google.com/share/c7a62cf97a3b"
+            target="_blank"
+            rel="noopener noreferrer"
+            >generated with AI</a
+          ></em
+        >
+      </p>
+      <a href="mailto:contact@flameandflight.org">Contact us!</a>
     </footer>
-</body>
-
+  </body>
 </html>
